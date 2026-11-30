@@ -1,50 +1,55 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=LunetteRigide&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Banner" />
+# LunetteRigide
+
+**Software Engineering Student @ 42 Angoulême**  
+Focused on Systems Programming, Algorithms & Backend Development
+
+[![GitHub](https://img.shields.io/badge/GitHub-LunetteRigide-181717?style=flat-square&logo=github)](https://github.com/LunetteRigide)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/TON-PROFIL)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ton.email@exemple.com)
 
 </div>
 
 ---
 
-## 🛠️ Skills & Technologies
+### About Me
 
-### 💻 Programming Languages
+Currently completing the Core Curriculum at **42 Angoulême** (peer-to-peer, project-based software engineering program). I focus on building reliable, well-structured software from the ground up — from low-level memory management in C to scripting and automation in Python.
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
-### 💻 Tools & Build
-
-![Makefile](https://img.shields.io/badge/Makefile-6D00CC?style=for-the-badge&logo=gnu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 💻 Other
-
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-<!--
-Pour ajouter une techno, copie une ligne et change le nom, la couleur (hex) et le logo :
-![Nom](https://img.shields.io/badge/Nom-COULEUR?style=for-the-badge&logo=NOM_DU_LOGO&logoColor=white)
-Les noms de logos disponibles : https://simpleicons.org
--->
+- **Current focus:** Python, UNIX systems, algorithms, and clean code practices.
+- **Goal:** Preparing for an international software engineering internship (open to relocation, including Singapore).
 
 ---
 
-## 🎓 Study path
+### Technical Stack
 
-![42](https://img.shields.io/badge/École_42-000000?style=for-the-badge&logo=42&logoColor=white)
+**Languages**  
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-Student at **École 42**, a project-based school where you learn by building and by reviewing each other's work, with no teachers and no lectures.
+**Tools & Environments**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Makefile](https://img.shields.io/badge/Makefile-427819?style=flat-square&logo=gnu&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 
 ---
 
-<div align="center">
+### Featured Projects (42 Curriculum)
 
-[![GitHub](https://img.shields.io/badge/GitHub-LunetteRigide-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7)](https://github.com/LunetteRigide)
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| **[Libft](https://github.com/LunetteRigide/libft)** | `C` `Makefile` | Custom implementation of standard C library functions and linked list utilities. |
+| **[ft_printf](https://github.com/LunetteRigide/ft_printf)** | `C` | Recreation of the `printf` function handling variadic arguments and format specifiers. |
+| **[get_next_line](https://github.com/LunetteRigide/get_next_line)** | `C` | Line-by-line file descriptor reader managing static buffers and dynamic memory allocation. |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer" />
+*(Update links and add upcoming Python / system projects as you progress through the curriculum.)*
 
-</div>
+---
+
+### Education
+
+**42 Angoulême** — *Software Engineering*  
+Intensive project-based curriculum covering C programming, UNIX architecture, algorithms, networking, and object-oriented programming.
