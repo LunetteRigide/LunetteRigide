@@ -6,7 +6,7 @@
 Focused on Systems Programming, Algorithms & Backend Development
 
 [![GitHub](https://img.shields.io/badge/GitHub-LunetteRigide-181717?style=flat-square&logo=github)](https://github.com/LunetteRigide)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ton.email@exemple.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:devinast.ethan.pro@gmail.com)
 
 </div>
 
