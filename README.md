@@ -1,6 +1,6 @@
 <div align="center">
 
-# LunetteRigide
+# Ethan Devinast--Jacob
 
 **Software Engineering Student @ 42 Angoulême**  
 Focused on Systems Programming, Algorithms & Backend Development
