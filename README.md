@@ -40,8 +40,8 @@ Currently completing the Core Curriculum at **42 Angoulême** (peer-to-peer, pro
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[Libft](https://github.com/LunetteRigide/libft)** · **[ft_printf](https://github.com/LunetteRigide/ft_printf)** · **[get_next_line](https://github.com/LunetteRigide/get_next_line)** | `C` `Makefile` | The foundations of the curriculum: a custom C library (standard functions and linked lists), a recreation of `printf` handling variadic arguments and format specifiers, and a line-by-line file descriptor reader managing static buffers and dynamic memory. |
-| **[push_swap](https://github.com/LunetteRigide/push_swap)** | `C` `Makefile` | Sorting a stack of integers using a limited set of operations, with as few moves as possible. |
+| **[Libft](https://github.com/LunetteRigide/Libft42)** · **[ft_printf](https://github.com/LunetteRigide/printf42)** · **[get_next_line](https://github.com/LunetteRigide/Get_Next_Line_42)** | `C` `Makefile` | The foundations of the curriculum: a custom C library (standard functions and linked lists), a recreation of `printf` handling variadic arguments and format specifiers, and a line-by-line file descriptor reader managing static buffers and dynamic memory. |
+| **[push_swap](https://github.com/LunetteRigide/Push_Swap42)** | `C` `Makefile` | Sorting a stack of integers using a limited set of operations, with as few moves as possible. |
 
 *(Update links and add upcoming Python / system projects as you progress through the curriculum.)*
 
